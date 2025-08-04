@@ -1,0 +1,331 @@
+:root {
+    --primaryColor: #649C9F;
+    --secondaryColor: #E8A67A;
+    --primaryColorFont: #314D4F;
+    --SecondaryFontLight: #5C6A6A;
+    --primaryFontColor: #FAFBFB;
+    --SecondaryFontColor: #1C2C2D;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Source Sans Pro;
+}
+
+html,
+body {
+    background-color: #F3F7F6;
+    width: 100%;
+    overflow-x: hidden;
+    padding: 70px 0;
+    font-size: 12px;
+}
+
+@media only screen and (min-width: 600px) {
+    html {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 992px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Section 1 (Bootstrap) */
+.container .hero-para h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--primaryColorFont);
+    margin: 0 0 .5rem 0;
+}
+
+.container .hero-para p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--SecondaryFontLight);
+    margin: 0 0 2.5rem 0;
+}
+
+.container .hero-para a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 32px;
+    padding: .25rem .25rem .25rem 1.5rem;
+    background-color: var(--primaryColor);
+    color: var(--primaryFontColor);
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.container .hero-para a img {
+    padding: .75rem;
+    border-radius: 24px;
+    background-color: var(--primaryFontColor);
+    color: var(--primaryColor);
+}
+
+.container .main-img {
+    text-align: center;
+}
+
+
+/* Section 2 (Flexbox)  */
+.hero-section {
+    padding: 80px 0;
+}
+
+.hero-container {
+    width: 90%;
+    max-width: 1265px;
+    margin: 0 auto;
+}
+
+.hero-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1 1 600px;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--primaryColorFont);
+    margin: 0 0 .5rem 0;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--SecondaryFontLight);
+    margin: 0 0 2.5rem 0;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    border: 0;
+    gap: 10px;
+    border-radius: 32px;
+    padding: .25rem .25rem .25rem 1.5rem;
+    background-color: var(--primaryColor);
+    color: var(--primaryFontColor);
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    text-decoration: none;
+
+}
+
+.cta-btn img {
+    padding: .75rem;
+    border-radius: 24px;
+    background-color: var(--primaryFontColor);
+    color: var(--primaryColor);
+}
+
+.hero-image {
+    flex: 1 1 500px;
+    text-align: center;
+}
+
+.hero-image figure img {
+    max-width: 100%;
+}
+
+
+/* Section 3 (Bootstrap) */
+.container .title-blog {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primaryColorFont);
+    margin: 0 0 2rem 0;
+    text-align: center;
+}
+
+.container .card-package {
+    background-color: var(--primaryFontColor);
+    border-radius: 24px;
+}
+
+.container .card-package figure img {
+    border-radius: 24px 24px 0 0;
+}
+
+.container .card-package figcaption {
+    padding: .5rem 1rem 1rem 1rem;
+}
+
+.container .card-package figcaption h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primaryColorFont);
+    margin: 0 0 .25rem 0;
+}
+
+.container .card-package figcaption p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--SecondaryFontLight);
+    margin: 0 0 1rem 0;
+}
+
+.container .card-package figcaption a {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primaryColorFont);
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.container .card-package figcaption a svg {
+    color: var(--secondaryColor);
+}
+
+/* Section 4 (Grid) */
+.blog-container {
+    width: 90%;
+    max-width: 1232px;
+    margin: 0 auto;
+    padding: 5rem 0;
+}
+
+.blog-container .title-blog {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primaryColorFont);
+    margin: 0 0 2rem 0;
+    text-align: center;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-content: center;
+    gap: 16px;
+}
+
+.card-package {
+    background-color: var(--primaryFontColor);
+    border-radius: 24px;
+}
+
+.card-package figure {
+    margin: 0;
+}
+
+.card-package figure img {
+    max-width: 100%;
+    border-radius: 24px 24px 0 0;
+}
+
+.blog-container .blog-grid .card-package figcaption {
+    padding: .5rem 1rem 1rem 1rem;
+}
+
+.blog-container .blog-grid .card-package figcaption h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primaryColorFont);
+    margin: 0 0 .25rem 0;
+}
+
+.blog-container .blog-grid .card-package figcaption p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--SecondaryFontLight);
+    margin: 0 0 1rem 0;
+}
+
+.blog-container .blog-grid .card-package figcaption a {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primaryColorFont);
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.blog-container .blog-grid .card-package figcaption a svg {
+    color: var(--secondaryColor);
+}
+
+/* Section 5 (Bootstrap) */
+.bg-banner {
+    background: url(assets/img/banner.svg) no-repeat center center / cover;
+    text-align: center;
+    padding: 7.5rem 0;
+}
+
+.bg-banner article {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.bg-banner h5 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--SecondaryFontColor);
+    margin: 0 0 .5rem 0;
+
+}
+
+.bg-banner p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--primaryColorFont);
+    margin: 0 0 2rem 0;
+}
+
+.group-btn {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.group-btn a:nth-of-type(1) {
+    padding: 1rem 2.5rem;
+    background-color: var(--primaryColor);
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 32px;
+    color: var(--primaryFontColor);
+
+}
+
+.group-btn a:nth-of-type(2) {
+    padding: 1rem 4.375rem;
+    background-color: rgba(250, 251, 251, 0.6);
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 32px;
+    color: var(--primaryColor);
+    border: 1px solid #649C9F;
+}
